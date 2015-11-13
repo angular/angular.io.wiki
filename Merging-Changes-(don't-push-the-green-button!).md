@@ -3,8 +3,6 @@ This project (like angular/angular) doesn't do simple merges, so **don't push Gi
 Instead, follow a procedure like this one. (These notes are based on Ward's setup. Many other
 possibilities exist, but this one seems reasonable and it works for him.)
 
-**WARNING:** These instructions haven't been tested yet. Kathy plans to test them and
-expand on them soon.
 
 ## One-time setup: Create a repo just for merging
 
@@ -13,26 +11,24 @@ but create another for merging.
 You'll edit its local git configuration
 to make merging easier.
 
-1. Create a local copy of the angular/angular.io repo.
-[PENDING: put explicit directions here. Give it a mergerific name.]
+1. Clone the angular/angular.io repo.
+  ```
+mkdir angular.io-MERGE
+cd angular.io-MERGE
+git clone https://github.com/angular/angular.io.git
+```
 
 2. Edit the **local** git configuration file (not the global one):
   ```
-cd <your copy of the mergerific angular.io repo>
+cd angular.io
 vim .git/config  # Use your favorite editor
 ```
 
-3. Remove the `[remote "origin"]` entry. [PENDING: check!]
+3. Change `origin` to `upstream` throughout the file.
 
-4. Add the following: [PENDING: check indentation]
+4. Add aliases for `pr` and `voodoo`:
+
   ```
-[remote "upstream"]
-  url = https://github.com/angular/angular.io.git
-    fetch = +refs/heads/*:refs/remotes/upstream/*
-    fetch = +refs/pull/*/head:refs/remotes/upstream/pr/*
-[branch "master"]
-    remote = upstream
-  merge = refs/heads/master
 [alias]
   # Add a GitHub pull request to your local repo and checkout
   # Usage: git pr 123 (where 123 is the pull request number)
@@ -49,18 +45,14 @@ At the end, your `.git/config` file should look something like this:
 ```
 [core]
   repositoryformatversion = 0
-  filemode = false
   bare = false
   logallrefupdates = true
-  symlinks = false
   ignorecase = true
-  hideDotFiles = dotGitOnly
 [remote "upstream"]
   url = https://github.com/angular/angular.io.git
-    fetch = +refs/heads/*:refs/remotes/upstream/*
-    fetch = +refs/pull/*/head:refs/remotes/upstream/pr/*
+  fetch = +refs/heads/*:refs/remotes/upstream/*
 [branch "master"]
-    remote = upstream
+  remote = upstream
   merge = refs/heads/master
 [alias]
   # Add a GitHub pull request to your local repo and checkout
@@ -73,10 +65,13 @@ At the end, your `.git/config` file should look something like this:
   voodoo = "!f() { git fetch upstream; git rebase upstream/master; } ; f"
 ```
 
-NOTE: Kathy's default values for `filemode`, `symlinks`, and `precomposeunicode` were different.
-That might not matter.
+NOTE: You might have additional configuration, such as for `filemode`, `symlinks`,
+and `precomposeunicode`.
+
 
 ## Merge away
+
+**WARNING:** These instructions haven't been tested yet.
 
 Sync your local repo with the remote one.
 
@@ -87,7 +82,8 @@ git voodoo
 
 (`git voodoo` is equivalent to `git fetch upstream` followed by `git rebase upstream/master`.
 We probably overuse it in these instructions, but it's better to do it unnecessarily than
-to forget to do it.)
+to forget to do it. Note that `git status`, and perhaps other commands, will be confused until
+you do that voodoo for the first time.)
 
 Get the pull request files. For example, if the pull request # is 123:
 
