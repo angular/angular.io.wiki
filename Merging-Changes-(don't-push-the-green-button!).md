@@ -101,6 +101,8 @@ git commit -c HEAD --amend
 ```
 
 Make sure your branch has the commits you expect for that PR!
+[PENDING: Give more guidance here. You'll see more than just that PR, so what
+exactly are you looking for?]
 
 ```
 git voodoo
