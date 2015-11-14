@@ -85,24 +85,25 @@ git checkout master
 git voodoo
 ```
 
-  (`git voodoo` is equivalent to `git fetch upstream` followed by `git rebase upstream/master`.
-  We probably overuse it in these instructions, but it's better to do it unnecessarily than
+  >`git voodoo` is equivalent to `git fetch upstream` followed by `git rebase upstream/master`.
+  >
+  >We probably overuse it in these instructions, but it's better to do it unnecessarily than
   to forget to do it. Note that `git status`, and perhaps other commands, will be confused until
-  you do that voodoo for the first time.)
+  you do that voodoo for the first time.
 
 2. Get the pull request files. For example, if the pull request # is 123:
   ```
 git pr 123
 ```
 
-  (`git pr` is equivalent to `git checkout upstream/pr/123` followed by `git checkout -b pr-123`.)
+  >`git pr` is equivalent to `git checkout upstream/pr/123` followed by `git checkout -b pr-123`.
 
 3. Edit the commit message, making sure it follows the
   [commit message guidelines](https://github.com/angular/angular/blob/master/CONTRIBUTING.md#commit)
   and perhaps reflects messages for similar
   [pull requests](https://github.com/angular/angular.io/pulls?q=is%3Apr+is%3Aclosed).  
   
-  Almost always means adding "closes #123" on a new line of the last commit message which has
+  Almost always add "closes #123" on a new line of the last commit message which has
   an important side-effects:
   * adds a link to the PR to this commit
   * closes the PR
@@ -120,8 +121,10 @@ git voodoo
 5. Make sure your branch has the commits you expect for that PR!  
   
   ```
-git log -v -n 3 (n is optional; limits the number of commits displayed)
+git log -v -n 3 
 ```
+  >n is optional; limits the number of commits displayed
+
   Should see the pr commit(s) followed by the top prior commits on master.
   **Stop** and reconsider if you see anything else ... or if you forgot to
   add the "#closes #123"
@@ -140,5 +143,4 @@ git branch -D pr-123
 
 8. Go to https://github.com/angular/angular.io/pulls and confirm that the PR is closed (i.e., it is no longer listed).
 
-  If it is still open ... most likely because we omitted "closes #123" ... close the PR now with a comment linking back to
-  this commit. 
+  If it is still open ... most likely because we omitted "closes #123" ... close the PR now with a comment linking back to this commit. 
