@@ -3,8 +3,7 @@ This project (like angular/angular) doesn't do simple merges, so **don't push Gi
 Instead, follow a procedure like this one. (These notes are based on Ward's setup. Many other
 possibilities exist, but this one seems reasonable and it works for him.)
 
-If you've already set up your merge repo, go straight to
-[Merge away](#merge-away).
+If you've already set up your merge repo, go straight to [Merge!](#merge-away)
 
 
 ## One-time setup: Create a repo just for merging
@@ -72,9 +71,9 @@ NOTE: You might have additional configuration, such as for `filemode`, `symlinks
 and `precomposeunicode`.
 
 
-## Merge away
+## Merge!
 
-**WARNING:** These instructions haven't been tested yet.
+**WARNING:** These instructions haven't been fully tested yet.
 
 Sync your local repo with the remote one.
 
@@ -96,35 +95,35 @@ git pr 123
 
 (`git pr` is equivalent to `git checkout upstream/pr/123` followed by `git checkout -b pr-123`.)
 
-Make sure the commit message is OK:
+Make sure the commit message is OK:  
 [PENDING: link to commit message guidelines.]
 
 ```
 git commit -c HEAD --amend
 ```
 
-Make sure your branch has the commits you expect for that PR!
+Make sure your branch has the commits you expect for that PR!  
 [PENDING: Give more guidance here. You'll see more than just that PR, so what
-exactly are you looking for?]
+exactly are you looking for? What do you do if there's a problem?]
 
 ```
 git voodoo
 git log -v
 ```
 
-Push the change: [PENDING: be more opinionated about branch vs. master]
+Push the change:  
 
-~~`git push upstream HEAD:master` (if we are in a detached HEAD) ... or~~
-
-`git push upstream pr-123:master` (if we are using a branch)
+```
+git push upstream pr-123:master
+```
 
 Clean up.
 
 ```
-git checkout master (discards the detached HEAD)
+git checkout master
 git voodoo
-git branch -D pr-123(if using branch)
+git branch -D pr-123
 ```
 
-Then go to github and close the PR.
+Then go to https://github.com/angular/angular.io/pulls and close the PR.
 I think we might want to have a comment linking to where the PR was included.
