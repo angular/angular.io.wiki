@@ -3,6 +3,9 @@ This project (like angular/angular) doesn't do simple merges, so **don't push Gi
 Instead, follow a procedure like this one. (These notes are based on Ward's setup. Many other
 possibilities exist, but this one seems reasonable and it works for him.)
 
+If you've already set up your merge repo, go straight to
+[Merge away](#merge-away).
+
 
 ## One-time setup: Create a repo just for merging
 
@@ -93,8 +96,8 @@ git pr 123
 
 (`git pr` is equivalent to `git checkout upstream/pr/123` followed by `git checkout -b pr-123`.)
 
-If you need to change the commit message (e.g., `\nCloses #123`):
-[PENDING: check why HEAD? unnecessary if you're on a branch?]
+Make sure the commit message is OK:
+[PENDING: link to commit message guidelines.]
 
 ```
 git commit -c HEAD --amend
