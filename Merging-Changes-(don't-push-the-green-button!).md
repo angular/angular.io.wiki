@@ -3,7 +3,7 @@ This project (like angular/angular) doesn't do simple merges, so **don't push Gi
 Instead, follow a procedure like this one. (These notes are based on Ward's setup. Many other
 possibilities exist, but this one seems reasonable and it works for him.)
 
-If you've already set up your merge repo, go straight to [Merge!](#merge-away)
+If you've already set up your merge repo, go straight to [Merge!](#merge)
 
 
 ## One-time setup: Create a repo just for merging
