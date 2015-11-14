@@ -101,9 +101,10 @@ git pr 123
   [pull requests](https://github.com/angular/angular.io/pulls?q=is%3Apr+is%3Aclosed).  
   
   Almost always means adding "closes #123" on a new line of the last commit message which has
-  the important side-effects of
-  * closing the PR
-  * adding a link in the closed PR back to this commit
+  an important side-effects:
+  * adds a link to the PR to this commit
+  * closes the PR
+  * adds a back-link to this commit in the closed PR 
 
   ```
 git commit -c pr-123 --amend
