@@ -63,6 +63,7 @@ At the end, your `.git/config` file should look something like this:
   #   Creates a new branch: pr-123 containing the contents of the pull request
   #   Replaces "git checkout upstream/pr/123 && git checkout -b pr-123"
   pr = "!f() { git fetch upstream refs/pull/$1/head:pr-$1; git checkout pr-$1; } ; f"
+
   # Do the "fetch upstream && rebase upstream master" dance
   # Usage: git voodoo
   voodoo = "!f() { git fetch upstream; git rebase upstream/master; } ; f"
@@ -98,30 +99,43 @@ git pr 123
   [commit message guidelines](https://github.com/angular/angular/blob/master/CONTRIBUTING.md#commit)
   and perhaps reflects messages for similar
   [pull requests](https://github.com/angular/angular.io/pulls?q=is%3Apr+is%3Aclosed).  
-  [PENDING: is that right?]
+  
+  Almost always means adding "closes #123" on a new line of the last commit message which has
+  the important side-effects of
+  * closing the PR
+  * adding a link in the closed PR back to this commit
+
   ```
-git commit -c HEAD --amend
+git commit -c pr-123 --amend
 ```
 
-4. Make sure your branch has the commits you expect for that PR!  
-  [PENDING: Give more guidance here. You'll see more than just that PR, so what
-  exactly are you looking for? What do you do if there's a problem?]
+4. Fetch and rebase master
   ```
 git voodoo
-git log -v
 ```
 
-5. Push the change:
+5. Make sure your branch has the commits you expect for that PR!  
+  
+  ```
+git log -v -n 3 (n is optional; limits the number of commits displayed)
+```
+  Should see the pr commit(s) followed by the top prior commits on master.
+  **Stop** and reconsider if you see anything else ... or if you forgot to
+  add the "#closes #123"
+
+6. Push the change:
   ```
 git push upstream pr-123:master
 ```
 
-6. Clean up.
+7. Clean up.
   ```
 git checkout master
 git voodoo
 git branch -D pr-123
 ```
 
-7. Go to https://github.com/angular/angular.io/pulls and close the PR.  
-[PENDING: Recommend adding a comment linking to where the PR was included?]
+8. Go to https://github.com/angular/angular.io/pulls and confirm that the PR is closed (i.e., it is no longer listed).
+
+  If it is still open ... most likely because we omitted "closes #123" ... close the PR now with a comment linking back to
+  this commit. 
