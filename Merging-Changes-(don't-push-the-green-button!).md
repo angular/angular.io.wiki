@@ -37,6 +37,7 @@ vim .git/config  # Use your favorite editor
   #   Creates a new branch: pr-123 containing the contents of the pull request
   #   Replaces "git checkout upstream/pr/123 && git checkout -b pr-123"
   pr = "!f() { git fetch upstream refs/pull/$1/head:pr-$1; git checkout pr-$1; } ; f"
+
   # Do the "fetch upstream && rebase upstream master" dance
   # Usage: git voodoo
   voodoo = "!f() { git fetch upstream; git rebase upstream/master; } ; f"
