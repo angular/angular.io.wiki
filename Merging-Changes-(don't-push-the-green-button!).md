@@ -75,55 +75,49 @@ and `precomposeunicode`.
 
 **WARNING:** These instructions haven't been fully tested yet.
 
-Sync your local repo with the remote one.
-
-```
+1. Sync your local repo with the remote one.
+  ```
 git checkout master
 git voodoo
 ```
 
-(`git voodoo` is equivalent to `git fetch upstream` followed by `git rebase upstream/master`.
-We probably overuse it in these instructions, but it's better to do it unnecessarily than
-to forget to do it. Note that `git status`, and perhaps other commands, will be confused until
-you do that voodoo for the first time.)
+  (`git voodoo` is equivalent to `git fetch upstream` followed by `git rebase upstream/master`.
+  We probably overuse it in these instructions, but it's better to do it unnecessarily than
+  to forget to do it. Note that `git status`, and perhaps other commands, will be confused until
+  you do that voodoo for the first time.)
 
-Get the pull request files. For example, if the pull request # is 123:
-
-```
+2. Get the pull request files. For example, if the pull request # is 123:
+  ```
 git pr 123
 ```
 
-(`git pr` is equivalent to `git checkout upstream/pr/123` followed by `git checkout -b pr-123`.)
+  (`git pr` is equivalent to `git checkout upstream/pr/123` followed by `git checkout -b pr-123`.)
 
-Make sure the commit message is OK:  
-[PENDING: link to commit message guidelines.]
-
-```
+3. Make sure the commit message is OK:  
+  [PENDING: link to commit message guidelines.]
+  ```
 git commit -c HEAD --amend
 ```
 
-Make sure your branch has the commits you expect for that PR!  
-[PENDING: Give more guidance here. You'll see more than just that PR, so what
-exactly are you looking for? What do you do if there's a problem?]
-
-```
+4. Make sure your branch has the commits you expect for that PR!  
+  [PENDING: Give more guidance here. You'll see more than just that PR, so what
+  exactly are you looking for? What do you do if there's a problem?]
+  ```
 git voodoo
 git log -v
 ```
 
-Push the change:  
-
-```
+5. Push the change:
+  ```
 git push upstream pr-123:master
 ```
 
-Clean up.
-
-```
+6. Clean up.
+  ```
 git checkout master
 git voodoo
 git branch -D pr-123
 ```
 
-Then go to https://github.com/angular/angular.io/pulls and close the PR.
-I think we might want to have a comment linking to where the PR was included.
+7. Go to https://github.com/angular/angular.io/pulls and close the PR.  
+[PENDING: Recommend adding a comment linking to where the PR was included?]
