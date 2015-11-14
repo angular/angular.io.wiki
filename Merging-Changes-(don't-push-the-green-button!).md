@@ -1,4 +1,6 @@
-This project (like angular/angular) doesn't do simple merges, so **don't push GitHub's green button!**
+This project (like angular/angular) doesn't do simple merges.
+
+### **Do not push GitHub's green "Merge pull request" button!**
 
 Instead, follow a procedure like this one. (These notes are based on Ward's setup. Many other
 possibilities exist, but this one seems reasonable and it works for him.)
