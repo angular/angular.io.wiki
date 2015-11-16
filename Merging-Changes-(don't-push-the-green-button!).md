@@ -103,18 +103,19 @@ git pr 123
 4. Make sure the commit message follows the
   [commit message guidelines](https://github.com/angular/angular/blob/master/CONTRIBUTING.md#commit)
   and perhaps reflects messages for similar
-  [pull requests](https://github.com/angular/angular.io/pulls?q=is%3Apr+is%3Aclosed).  
+  [pull requests](https://github.com/angular/angular.io/pulls?q=is%3Apr+is%3Aclosed).
   Almost always add "closes #123" on a new line of the last commit message, which has
   these important side-effects:
   * adds a link to the PR to this commit
   * closes the PR
   * adds a back-link to this commit in the closed PR 
 
+  You can change the commit message with this command:
   ```
 git commit -c pr-123 --amend
 ```
 
-  Here's an example of the commit message:
+  Here's an example of a commit message:
   ```
 docs(samples): add Dart version of pipes example
 
