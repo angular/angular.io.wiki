@@ -100,13 +100,12 @@ git pr 123
 
 3. If necessary, squash commits. [PENDING: instructions? links to more info?]
 
-3. Make sure the commit message follows the
+4. Make sure the commit message follows the
   [commit message guidelines](https://github.com/angular/angular/blob/master/CONTRIBUTING.md#commit)
   and perhaps reflects messages for similar
   [pull requests](https://github.com/angular/angular.io/pulls?q=is%3Apr+is%3Aclosed).  
-  
-  Almost always add "closes #123" on a new line of the last commit message which has
-  theses important side-effects:
+  Almost always add "closes #123" on a new line of the last commit message, which has
+  these important side-effects:
   * adds a link to the PR to this commit
   * closes the PR
   * adds a back-link to this commit in the closed PR 
@@ -115,16 +114,19 @@ git pr 123
 git commit -c pr-123 --amend
 ```
 
-  > Examples of commit messages:
-  > * docs(samples): add Dart template syntax example
-  > * docs(quickstart-ts): add note about ES6 shim
+  Here's an example of the commit message:
+  ```
+docs(samples): add Dart version of pipes example
 
-4. Fetch and rebase master.
+closes #365
+```
+
+5. Fetch and rebase master.
   ```
 git voodoo
 ```
 
-5. Make sure your branch has the commits you expect for that PR!  
+6. Make sure your branch has the commits you expect for that PR!  
   
   ```
 git log -v -n 3 
@@ -135,18 +137,18 @@ git log -v -n 3
   **Stop** and reconsider if you see anything else ... or if you forgot to
   add the `closes #123`.
 
-6. Push the change.
+7. Push the change.
   ```
 git push upstream pr-123:master
 ```
 
-7. Clean up.
+8. Clean up.
   ```
 git checkout master
 git voodoo
 git branch -D pr-123
 ```
 
-8. Go to https://github.com/angular/angular.io/pulls and confirm that the PR is closed (it is no longer listed).
+9. Go to https://github.com/angular/angular.io/pulls and confirm that the PR is closed (it is no longer listed).
 
   If it is still open—most likely because you omitted "closes #123"—close the PR now with a comment linking back to this commit. 
