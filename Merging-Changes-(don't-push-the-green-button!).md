@@ -15,16 +15,17 @@ but create another for merging.
 You'll edit its local git configuration
 to make merging easier.
 
-1. Clone the angular/angular.io repo.
+1. Clone the angular/angular.io repo, putting it into the same directory that contains
+your [angular](https://github.com/angular/angular) clone and
+any other angular.io clones you have.
   ```
-mkdir angular.io-MERGE
-cd angular.io-MERGE
-git clone https://github.com/angular/angular.io.git
+cd ANGULAR-REPOS # In the directory that contains your angular repos
+git clone https://github.com/angular/angular.io.git angular.io-MERGE
 ```
 
 2. Edit the **local** git configuration file (not the global one):
   ```
-cd angular.io
+cd angular.io-MERGE
 vim .git/config  # Use your favorite editor
 ```
 
