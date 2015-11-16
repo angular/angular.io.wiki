@@ -113,6 +113,10 @@ git pr 123
 git commit -c pr-123 --amend
 ```
 
+  > Examples of commit messages:
+  > * docs(samples): add Dart template syntax example
+  > * docs(quickstart-ts): add note about ES6 shim
+
 4. Fetch and rebase master
   ```
 git voodoo
