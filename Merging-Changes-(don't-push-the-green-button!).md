@@ -18,13 +18,13 @@ to make merging easier.
 1. Clone the angular/angular.io repo, putting it into the same directory that contains
 your [angular](https://github.com/angular/angular) clone and
 any other angular.io clones you have.
-  ```
+  ```shell
 cd ANGULAR-REPOS # In the directory that contains your angular repos
 git clone https://github.com/angular/angular.io.git angular.io-MERGE
 ```
 
 2. Edit the **local** git configuration file (not the global one):
-  ```
+  ```shell
 cd angular.io-MERGE
 vim .git/config  # Use your favorite editor
 ```
@@ -81,7 +81,7 @@ and `precomposeunicode`.
 **WARNING:** These instructions haven't been fully tested yet.
 
 1. Sync your local repo with the remote one.
-  ```
+  ```shell
 git checkout master
 git voodoo
 ```
@@ -93,7 +93,7 @@ git voodoo
   you do that voodoo for the first time.
 
 2. Get the pull request files. For example, if the pull request # is 123:
-  ```
+  ```shell
 git pr 123
 ```
 
@@ -109,7 +109,7 @@ git pr 123
   the PR and add links between the PR and this commit.
 
   You can change the commit message with this command:
-  ```
+  ```shell
 git commit -c pr-123 --amend
 ```
 
@@ -121,13 +121,13 @@ closes #365
 ```
 
 5. Fetch and rebase master.
-  ```
+  ```shell
 git voodoo
 ```
 
 6. Make sure your branch has the commits you expect for that PR!  
   
-  ```
+  ```shell
 git log -v -n 3 
 ```
   >n is optional; limits the number of commits displayed
@@ -137,17 +137,17 @@ git log -v -n 3
   add the `closes #123`.
 
 1. Make sure your changes didn't break the site: [PENDING: do this before `git pr`, as well?]
-  ```
+  ```shell
 gulp check-deploy
 ```
 
 7. Push the change.
-  ```
+  ```shell
 git push upstream pr-123:master
 ```
 
 8. Clean up.
-  ```
+  ```shell
 git checkout master
 git voodoo
 git branch -D pr-123
