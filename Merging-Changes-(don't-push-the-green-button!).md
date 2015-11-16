@@ -104,11 +104,8 @@ git pr 123
   [commit message guidelines](https://github.com/angular/angular/blob/master/CONTRIBUTING.md#commit)
   and perhaps reflects messages for similar
   [pull requests](https://github.com/angular/angular.io/pulls?q=is%3Apr+is%3Aclosed).
-  Almost always add "closes #123" on a new line of the last commit message, which has
-  these important side-effects:
-  * adds a link to the PR to this commit
-  * closes the PR
-  * adds a back-link to this commit in the closed PR 
+  Almost always the commit message's last line should be "closes #123"; that will close
+  the PR and add links between the PR and this commit.
 
   You can change the commit message with this command:
   ```
