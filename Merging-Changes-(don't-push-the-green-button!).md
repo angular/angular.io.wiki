@@ -119,7 +119,7 @@ git commit -c pr-123 --amend
   > * docs(samples): add Dart template syntax example
   > * docs(quickstart-ts): add note about ES6 shim
 
-4. Fetch and rebase master
+4. Fetch and rebase master.
   ```
 git voodoo
 ```
@@ -133,9 +133,9 @@ git log -v -n 3
 
   Should see the pr commit(s) followed by the top prior commits on master.
   **Stop** and reconsider if you see anything else ... or if you forgot to
-  add the "#closes #123"
+  add the `closes #123`.
 
-6. Push the change:
+6. Push the change.
   ```
 git push upstream pr-123:master
 ```
@@ -147,6 +147,6 @@ git voodoo
 git branch -D pr-123
 ```
 
-8. Go to https://github.com/angular/angular.io/pulls and confirm that the PR is closed (i.e., it is no longer listed).
+8. Go to https://github.com/angular/angular.io/pulls and confirm that the PR is closed (it is no longer listed).
 
-  If it is still open ... most likely because we omitted "closes #123" ... close the PR now with a comment linking back to this commit. 
+  If it is still open—most likely because you omitted "closes #123"—close the PR now with a comment linking back to this commit. 
