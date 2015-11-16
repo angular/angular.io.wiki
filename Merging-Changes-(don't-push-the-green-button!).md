@@ -1,9 +1,9 @@
 This project (like angular/angular) doesn't do simple merges.
 
-### **Do not push GitHub's green "Merge pull request" button!**
+**IMPORTANT: Do not push GitHub's green "Merge pull request" button!**
 
-Instead, follow a procedure like this one. (These notes are based on Ward's setup. Many other
-possibilities exist, but this one seems reasonable and it works for him.)
+Instead, follow a procedure like this one. These notes are based on Ward's setup. Many other
+possibilities exist, but this one works.
 
 If you've already set up your merge repo, go straight to [Merge!](#merge)
 
@@ -134,6 +134,11 @@ git log -v -n 3
   Should see the pr commit(s) followed by the top prior commits on master.
   **Stop** and reconsider if you see anything else ... or if you forgot to
   add the `closes #123`.
+
+1. Make sure your changes didn't break the site: [PENDING: do this before `git pr`, as well?]
+  ```
+gulp check-deploy
+```
 
 7. Push the change.
   ```
