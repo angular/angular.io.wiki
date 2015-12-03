@@ -118,7 +118,7 @@ git commit -c pr-123 --amend
   ```
 docs(samples): add Dart version of pipes example
 
-closes #365
+closes #123
 ```
 
 5. Fetch and rebase master.
