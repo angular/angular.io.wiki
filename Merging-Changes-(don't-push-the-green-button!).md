@@ -137,7 +137,7 @@ git log -v -n 3
   **Stop** and reconsider if you see anything else ... or if you forgot to
   add the `closes #123`.
 
-1. Make sure your changes didn't break the site: [PENDING: do this before `git pr`, as well?]
+1. Make sure your changes didn't break the site:
   ```shell
 gulp check-deploy
 ```
