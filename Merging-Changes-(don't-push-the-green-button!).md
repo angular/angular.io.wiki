@@ -2,9 +2,10 @@ This project (like angular/angular) doesn't do simple merges.
 
 **IMPORTANT: Do not push GitHub's green "Merge pull request" button!**
 
-Instead, follow a procedure like this one. These notes are based on Ward's setup. Many other
+Instead, follow a procedure like this one. These notes are based on Ward's setup, and
+Kathy has followed them many times. Many other
 possibilities exist (e.g. see [Using Git with Angular repositories](https://docs.google.com/document/d/1h8nijFSaa1jG_UE8v4WP7glh5qOUXnYtAtJh_gwOQHI/edit)),
-but this one is nice and simple.
+but this procedure is nice and simple.
 
 If you've already set up your merge repo, go straight to [Merge!](#merge)
 
@@ -78,8 +79,6 @@ and `precomposeunicode`.
 
 
 ## Merge!
-
-**WARNING:** These instructions haven't been fully tested yet.
 
 1. Sync your local repo with the remote one.
   ```shell
