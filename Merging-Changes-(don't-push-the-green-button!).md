@@ -99,7 +99,11 @@ git pr 123
 
   >`git pr` is equivalent to `git checkout upstream/pr/123` followed by `git checkout -b pr-123`.
 
-3. If necessary, squash commits. [PENDING: instructions? links to more info?]
+3. If necessary, squash commits.
+  ```shell
+git rebase -i upstream/master
+(...pick the first change, and fixup the rest...)
+```
 
 4. Make sure the commit message follows the
   [commit message guidelines](https://github.com/angular/angular/blob/master/CONTRIBUTING.md#commit)
