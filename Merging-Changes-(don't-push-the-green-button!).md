@@ -25,15 +25,21 @@ cd ANGULAR-REPOS # In the directory that contains your angular repos
 git clone https://github.com/angular/angular.io.git angular.io-MERGE
 ```
 
-2. Edit the **local** git configuration file (not the global one):
+2. Do the [usual setup](https://github.com/angular/angular.io) required to build the docs:
   ```shell
 cd angular.io-MERGE
+nvm use 4
+npm install
+```
+
+3. Edit the **local** git configuration file (not the global one):
+  ```shell
 vim .git/config  # Use your favorite editor
 ```
 
-3. Change `origin` to `upstream` throughout the file.
+4. Change `origin` to `upstream` throughout the file.
 
-4. Add aliases for `pr` and `voodoo`:
+5. Add aliases for `pr` and `voodoo`:
 
   ```
 [alias]
