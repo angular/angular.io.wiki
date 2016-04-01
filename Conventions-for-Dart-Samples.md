@@ -5,35 +5,35 @@
 This page describes our conventions for Dart samples on angular.io and in other
 places that feature Angular 2 & Dart.
 
-**Contents** [PENDING: make these links]
+**Contents**
 
-* Guidelines
-  * Use the stagehand web-angular template
-    * Omit .gitignore
-    * Add .analysis_options
-    * Test with (but don’t commit) web/styles.css
-    * Don’t add LICENSE, README, and other non-essential files
-  * Follow the structure of the TypeScript example (mostly)
+* [Guidelines](#guidelines)
+  * [Use the stagehand web-angular template](#use-the-stagehand-web-angular-template)
+    * [Omit .gitignore](#omit-gitignore)
+    * [Add .analysis_options](#add-analysis_options)
+    * [Test with (but don’t commit) web/styles.css](#test-with-but-dont-commit-webstylescss)
+    * [Don’t add LICENSE, README, and other non-essential files](#dont-add-license-readme-and-other-non-essential-files)
+  * [Follow the structure of the TypeScript example (mostly)](#follow-the-structure-of-the-typescript-example-mostly)
     * Keep #docregion comments
     * Import the same files
     * Which files go where?
       * web
       * test
       * lib
-  * Follow the guidelines in Effective Dart
+  * [Follow the guidelines in Effective Dart](#follow-the-guidelines-in-effective-dart)
     * Use alphabetical import order
     * Use lowercase_underscore_separation in filenames
     * Run dartfmt on all your code
       * Readability
       * Line length
-  * Quote consistently
+  * [Quote consistently](#quote-consistently)
     * Use single quotes in Dart code*
     * Use double quotes in HTML
-  * Use consistent spacing
+  * [Use consistent spacing](#use-consistent-spacing)
     * In inline templates
     * In HTML & templates
-  * Tell your reviewers about Dart differences from TS
-* TODO
+  * [Tell your reviewers about Dart differences from TS](#tell-your-reviewers-about-dart-differences-from-ts)
+* [TODO](#todo)
 
 # Guidelines
 
