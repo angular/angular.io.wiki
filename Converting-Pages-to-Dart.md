@@ -35,7 +35,17 @@ and that this sample follows [our conventions](https://github.com/angular/angula
 
 1. Modify the Dart version's `+make\*` code to use the Dart copy of the sample.
 
-1. Add asides for "Dart Differences" (diffs from TS/JS). 
+1. Add asides for "Dart Differences" (diffs from TS/JS). An example:
+
+        .callout.is-helpful
+          header Dart difference: Arrays are lists
+          :marked
+            Arrays in JavaScript correspond to lists in Dart
+            (instances of the `List` class).
+            This chapter uses _array_ and _list_ interchangeably.
+            For more information, see
+            [Lists](https://www.dartlang.org/docs/dart-up-and-running/ch02.html#lists)
+            in the [Dart language tour](https://www.dartlang.org/docs/dart-up-and-running/ch02.html).
 
 1. Fix [common conversion issues](#common-conversion-issues). 
 
