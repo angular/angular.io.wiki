@@ -14,11 +14,22 @@ and that this sample follows [our conventions](https://github.com/angular/angula
 
 [PENDING: link to an example]
 
-1. Start the server: `gulp serve-and-sync-devguide` 
+1. Start the server:
+
+        gulp serve-and-sync-devguide
+
 1. Copy the TypeScript version of the page into the corresponding Dart location.
-1. After the intro and before the first heading, link to the Dart source code.
-1. Modify the Dart version's +make\* code to use the Dart copy of the sample.
+
+1. After the intro and before the first heading, remove the link to the running example.
+   Instead, link to the Dart source code. For now, the text and link should be something like this:
+
+        The complete source code for the example app in this chapter is
+        [in GitHub](https://github.com/angular/angular.io/tree/master/public/docs/_examples/template-syntax/dart).
+
+1. Modify the Dart version's `+make\*` code to use the Dart copy of the sample.
+
 1. Add asides for "Dart Differences" (diffs from TS/JS). 
+
 1. Fix [common conversion issues](#common-conversion-issues). 
 
 
