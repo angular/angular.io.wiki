@@ -47,7 +47,10 @@ and that this sample follows [our conventions](https://github.com/angular/angula
             [Lists](https://www.dartlang.org/docs/dart-up-and-running/ch02.html#lists)
             in the [Dart language tour](https://www.dartlang.org/docs/dart-up-and-running/ch02.html).
 
-1. Fix [common conversion issues](#common-conversion-issues). 
+1. Look for and fix [common differences](#common-differences).
+
+1. Read through the page, and fix anything else you notice.
+   Try not to change the text too much. We can do an edit pass on the TS & Dart pages later.
 
 
 # The long way
