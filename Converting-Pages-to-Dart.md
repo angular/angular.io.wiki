@@ -253,8 +253,19 @@ If you see a message like <strong>Error - unexpected token "pipeless-text"</stro
 # Common differences
 
 * _array_ (TS) -> _list_ (Dart)  
-  _Array_ -> _List_
+  _Array_ -> _List_  
+  Watch out for "an list"!
 * _decoration_ (TS) -> _annotation_ (Dart)  
-  Just search for "decorat", in case of variants like _decorated_ (-> _annotated_).
+  Just search for "decorat", in case of variants like _decorated_ (-> _annotated_).  
+  Watch out for "a annotation"!
+  Also watch out for "property on...decorator", which is more like "argument of...annotation".
+* _npm_ -> _pub_ (usually; e.g., "npm start" -> "pub serve")
+* _TypeScript/JavaScript_ -> _Dart_ (usually)
+* Many TS/JS functions/methods take an array argument, where Dart instead uses optional parameters.  
+  Example: @Component()
+* Dart style is not to capitalize constant names.  
+  Example: `HEROES` -> `mockHeroes`
+* Filenames and directory structure is different. (See
+  [Conventions for Dart Samples](https://github.com/angular/angular.io/wiki/Conventions-for-Dart-Samples).)
 
 Note: You can’t just go through .jade files to get "Dart differences". The code diffs matter too.
