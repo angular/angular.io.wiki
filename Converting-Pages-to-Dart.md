@@ -20,6 +20,9 @@ and that this sample follows [our conventions](https://github.com/angular/angula
 
 1. Copy the TypeScript version of the page into the corresponding Dart location.
 
+   **Exception:** If this page has hardly any code samples, then it's easier to import the TS page
+   (see [The long way](#the-long-way)).
+
 1. After the intro and before the first heading, remove the link to the running example.
    Instead, link to the Dart source code.
 
