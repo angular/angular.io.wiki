@@ -21,7 +21,14 @@ and that this sample follows [our conventions](https://github.com/angular/angula
 1. Copy the TypeScript version of the page into the corresponding Dart location.
 
 1. After the intro and before the first heading, remove the link to the running example.
-   Instead, link to the Dart source code. For now, the text and link should be something like this:
+   Instead, link to the Dart source code.
+
+   OLD:
+
+        The [live example](/resources/live-examples/template-syntax/ts/plnkr.html)
+        demonstrates all of the syntax and code snippets described in this chapter.
+
+   NEW:
 
         The complete source code for the example app in this chapter is
         [in GitHub](https://github.com/angular/angular.io/tree/master/public/docs/_examples/template-syntax/dart).
