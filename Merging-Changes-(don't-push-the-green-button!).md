@@ -1,8 +1,10 @@
-This project (like angular/angular) doesn't do simple merges.
+This project (like angular/angular) doesn't do simple merges. It uses rebases and squashes to keep a simple, linear history.
 
-**IMPORTANT: Do not push GitHub's green "Merge pull request" button!**
+Now that GitHub lets you squash as you merge, this page is less necessary, I think.
+You **can** push the green button. At least sometimes.
 
-Instead, follow a procedure like this one. These notes are based on Ward's setup, and
+For those other times...
+These notes are based on Ward's setup, and
 Kathy has followed them many times. Many other
 possibilities exist (e.g. see [Using Git with Angular repositories](https://docs.google.com/document/d/1h8nijFSaa1jG_UE8v4WP7glh5qOUXnYtAtJh_gwOQHI/edit)),
 but this procedure is nice and simple.
