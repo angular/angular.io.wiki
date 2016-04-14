@@ -261,6 +261,8 @@ If you see a message like <strong>Error - unexpected token "pipeless-text"</stro
   * Watch out for "property on...decorator", which is more like "argument of...annotation".
   * Watch out for "function" and "call" in reference to an annotation. (TS implements annotations using function calls, not constructor invocations.)
 * _npm_ -> _pub_ (usually; e.g., "npm start" -> "pub serve")
+* promise -> future
+  * Watch for for "callback". In Dart you usually use async-await instead.
 * _TypeScript/JavaScript_ -> _Dart_ (usually)
 * Many TS/JS functions/methods take an array argument, where Dart instead uses optional parameters.  
   Example: @Component()
