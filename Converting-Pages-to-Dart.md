@@ -9,10 +9,9 @@ Either way, be sure to check for [common differences](#common-differences).
 These procedures assume that you already have a Dart version of the sample used by the page you're converting,
 and that this sample follows [our conventions](https://github.com/angular/angular.io/wiki/Conventions-for-Dart-Samples).
 
-
 # Quick and dirty
 
-[PENDING: link to an example]
+For example diffs, see these TOH PRs: [#1091](https://github.com/angular/angular.io/pull/1091), [#1071](https://github.com/angular/angular.io/pull/1071), [#1065](https://github.com/angular/angular.io/pull/1065), [#1063](https://github.com/angular/angular.io/pull/1063)
 
 1. Start the server:
 
