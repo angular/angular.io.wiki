@@ -254,11 +254,12 @@ If you see a message like <strong>Error - unexpected token "pipeless-text"</stro
 
 * _array_ (TS) -> _list_ (Dart)  
   _Array_ -> _List_  
-  Watch out for "an list"!
+  * Watch out for "an list"!
 * _decoration_ (TS) -> _annotation_ (Dart)  
   Just search for "decorat", in case of variants like _decorated_ (-> _annotated_).  
-  Watch out for "a annotation"!
-  Also watch out for "property on...decorator", which is more like "argument of...annotation".
+  * Watch out for "a annotation"!
+  * Watch out for "property on...decorator", which is more like "argument of...annotation".
+  * Watch out for "function" and "call" in reference to an annotation. (TS implements annotations using function calls, not constructor invocations.)
 * _npm_ -> _pub_ (usually; e.g., "npm start" -> "pub serve")
 * _TypeScript/JavaScript_ -> _Dart_ (usually)
 * Many TS/JS functions/methods take an array argument, where Dart instead uses optional parameters.  
