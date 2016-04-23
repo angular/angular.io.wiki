@@ -13,14 +13,11 @@ and that this sample follows [our conventions](https://github.com/angular/angula
 
 For example diffs, see these TOH PRs: [#1091](https://github.com/angular/angular.io/pull/1091), [#1071](https://github.com/angular/angular.io/pull/1071), [#1065](https://github.com/angular/angular.io/pull/1065), [#1063](https://github.com/angular/angular.io/pull/1063)
 
-1. Start the server:
+1. Start the server: `gulp serve-and-sync-devguide`
 
-        gulp serve-and-sync-devguide
+1. Copy the TypeScript version of the page into the corresponding Dart location. **Exception:** If this page has hardly any code samples, then it's easier to import the TS page (see [The long way](#the-long-way)).
 
-1. Copy the TypeScript version of the page into the corresponding Dart location.
-
-   **Exception:** If this page has hardly any code samples, then it's easier to import the TS page
-   (see [The long way](#the-long-way)).
+1. Commit now, with the TS page unchanged . This will make it easier to use GitHub to highlight differences between the TS and Dart versions of the page. (This is optional, but recommended. We'll squish the commits later.)
 
 1. After the intro and before the first heading, remove the link to the running example.
    Instead, link to the Dart source code.
@@ -35,7 +32,7 @@ For example diffs, see these TOH PRs: [#1091](https://github.com/angular/angular
         The complete source code for the example app in this chapter is
         [in GitHub](https://github.com/angular/angular.io/tree/master/public/docs/_examples/template-syntax/dart).
 
-1. Modify the Dart version's `+make\*` code to use the Dart copy of the sample.
+1. Modify the Dart version's `+make...` code to use the Dart copy of the sample.
 
 1. Add asides for "Dart Differences" (diffs from TS/JS). An example:
 
@@ -53,6 +50,8 @@ For example diffs, see these TOH PRs: [#1091](https://github.com/angular/angular
 
 1. Read through the page, and fix anything else you notice.
    Try not to change the text too much. We can do an edit pass on the TS & Dart pages later.
+
+1. Before submitting a PR run: `gulp check-deploy`. This will ensure that the official build process has not been broken.
 
 
 # The long way
