@@ -299,11 +299,11 @@ In both Dart and HTML files, use double quotes for HTML.
 
 
 ```
-  @Component(
-    selector: 'my-app',
-    template: '''
-      <h2>My favorite hero is: {{myHero.name}}</h2>
-      <p *ngIf="heroes.length > 3">There are many heroes!</p>''')
+@Component(
+  selector: 'my-app',
+  template: '''
+    <h2>My favorite hero is: {{myHero.name}}</h2>
+    <p *ngIf="heroes.length > 3">There are many heroes!</p>''')
 ```
 ## Use consistent spacing
 
