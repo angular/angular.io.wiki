@@ -30,7 +30,7 @@ git clone https://github.com/angular/angular.io.git angular.io-MERGE
 2. Do the [usual setup](https://github.com/angular/angular.io) required to build the docs:
   ```shell
 cd angular.io-MERGE
-nvm use 4
+nvm use 5
 npm install
 ```
 
