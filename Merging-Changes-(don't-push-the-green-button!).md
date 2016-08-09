@@ -153,6 +153,11 @@ git log -v -n 3
 gulp check-deploy
 ```
 
+  **Deployment note:** If you're pushing angular.io, make sure you have the latest changes in
+  angular/angular and dart-lang/angular2 (next to your
+  angular.io directory). If you see a build failure in the JS doc generator, you might need to use
+  an older version. Example: `cd ../angular; git checkout tags/2.0.0-rc.4 -b 2rc4` 
+
 7. Push the change.
   ```shell
 git push upstream pr-123:master
