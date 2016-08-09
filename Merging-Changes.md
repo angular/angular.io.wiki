@@ -1,7 +1,8 @@
 This project (like angular/angular) doesn't do simple merges. It uses rebases and squashes to keep a simple, linear history.
 
-Now that GitHub lets you squash as you merge, this page is less necessary, I think.
-You **can** push the green button. At least sometimes.
+Now that GitHub lets you squash as you merge, this page is less necessary.
+If you're accepting a change as-is, with only commit message changes (if any),
+then you can push the green button.
 
 For those other times...
 These notes are based on Ward's setup, and
@@ -157,6 +158,13 @@ gulp check-deploy
   angular/angular and dart-lang/angular2 (next to your
   angular.io directory). If you see a build failure in the JS doc generator, you might need to use
   an older version. Example: `cd ../angular; git checkout tags/2.0.0-rc.4 -b 2rc4` 
+
+  **Speeding up the build:** If you've already built the Dart API docs, you should be able speed up the build-deploy cycle a bit by using these commands [PENDING: test these!]:
+  ```shell
+gulp build-compile --fast   # Build the docs, but don't update the Dart API docs
+gulp serve-www              # View the docs locally
+firebase deploy             # Deploy to the website
+```
 
 7. Push the change.
   ```shell
