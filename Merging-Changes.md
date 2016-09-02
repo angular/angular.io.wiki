@@ -159,11 +159,10 @@ gulp check-deploy
   angular.io directory). If you see a build failure in the JS doc generator, you might need to use
   an older version. Example: `cd ../angular; git checkout tags/2.0.0-rc.4 -b 2rc4` 
 
-  **Speeding up the build:** If you've already built the Dart API docs, you should be able speed up the build-deploy cycle a bit by using these commands [PENDING: test these!]:
+  **Speeding up the build:** If you aren't deploying **or** are deploying but have already harp-built the Dart API docs, you can greatly speed up the build by making harp ignore the API docs:
   ```shell
-gulp build-compile --fast   # Build the docs, but don't update the Dart API docs
-gulp serve-www              # View the docs locally
-firebase deploy             # Deploy to the website
+gulp build-dart-cheatsheet              # If necessary
+gulp check-deploy --lang=''             # Deploy to the website without rebuilding Dart API/cheatsheet
 ```
 
 7. Push the change.
