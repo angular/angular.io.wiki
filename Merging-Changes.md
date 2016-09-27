@@ -162,8 +162,8 @@ gulp check-deploy --lang=''             # Deploy to the website without rebuildi
 
   **Deployment note:** If you're pushing angular.io, make sure you have the latest changes in
   angular/angular and dart-lang/angular2 (next to your
-  angular.io directory). If you see a build failure in the JS doc generator, you might need to use
-  an older version. Example: `cd ../angular; git checkout tags/2.0.0-rc.4 -b 2rc4` 
+  angular.io directory). Run this command before generating the API docs: `git clean -xdf ./public/docs/dart/latest/api/`. [PENDING: do the equivalent for TS/JS API docs?] If you see a build failure in the JS doc generator, you might need to use
+  an older version. [PENDING: should you always?] Example: `cd ../angular; git checkout tags/2.0.0-rc.4 -b 2rc4`. You can get tag IDs from https://github.com/angular/angular/tags.
 
 7. Push the change.
   ```shell
