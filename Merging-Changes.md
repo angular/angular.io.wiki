@@ -154,6 +154,8 @@ git log -v -n 3
 gulp check-deploy
 ```
 
+  **Viewing the build:** By default, the pages are served at localhost:3000 and localhost:9000.
+
   **Speeding up the build:** If you aren't deploying **or** are deploying but have already harp-built the Dart API docs, you can greatly speed up the build by making harp ignore the API docs:
   ```shell
 gulp build-dart-cheatsheet              # If you're deploying or you made changes to the Dart cheatsheet
@@ -164,6 +166,8 @@ gulp check-deploy --lang=''             # Deploy to the website without rebuildi
   angular/angular and dart-lang/angular2 (next to your
   angular.io directory). Run this command before generating the API docs: `git clean -xdf ./public/docs/dart/latest/api/`. [PENDING: do the equivalent for TS/JS API docs?] If you see a build failure in the JS doc generator, you might need to use
   an older version. [PENDING: should you always?] Example: `cd ../angular; git checkout tags/2.0.0-rc.4 -b 2rc4`. You can get tag IDs from https://github.com/angular/angular/tags.
+  Before deploying, spot check a few pages:
+  [homepage](http://localhost:8080/), cheat sheet ([TS](http://localhost:8080/docs/ts/latest/guide/cheatsheet.html), [Dart](http://localhost:8080/docs/dart/latest/guide/cheatsheet.html)), API reference ([TS](http://localhost:8080/docs/ts/latest/api/index.html), [Dart](http://localhost:8080/docs/dart/latest/api/)).
 
 7. Push the change.
   ```shell
