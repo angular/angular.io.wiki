@@ -164,8 +164,7 @@ gulp check-deploy --lang=''             # Deploy to the website without rebuildi
 
   **Deployment note:** If you're pushing angular.io, make sure you have the latest changes in
   angular/angular and dart-lang/angular2 (next to your
-  angular.io directory). Run this command before generating the API docs: `git clean -xdf ./public/docs/dart/latest/api/`. [PENDING: do the equivalent for TS/JS API docs?] If you see a build failure in the JS doc generator, you might need to use
-  an older version. [PENDING: should you always?] Example: `cd ../angular; git fetch tags; git checkout tags/2.0.x -b 2.0.x`. You can get tag IDs from https://github.com/angular/angular/tags.
+  angular.io directory). Run this command before generating the API docs: `git clean -xdf ./public/docs/dart/latest/api/`. And make sure you're using the right branch/tag. On angular/angular, that's currently the 2.0.x branch: `git checkout 2.0.x`. On dart-lang/angular2, that's the [latest tag](https://github.com/dart-lang/angular2/tags), e.g.: `cd ../angular-dart; git checkout tags/2.0.0-beta.22 -b 2.0.0-beta.22`.
   Before deploying, spot check a few pages:
   [homepage](http://localhost:8080/), cheat sheet ([TS](http://localhost:8080/docs/ts/latest/guide/cheatsheet.html), [Dart](http://localhost:8080/docs/dart/latest/guide/cheatsheet.html)), API reference ([TS](http://localhost:8080/docs/ts/latest/api/index.html), [Dart](http://localhost:8080/docs/dart/latest/api/)).
 
